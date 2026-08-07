@@ -1,5 +1,5 @@
 function greeting() {
-    console.log("Hello!");
+    console.log("Hello from feature B!");
 }
 
 greeting();
